@@ -1,0 +1,24 @@
+# Local/editor noise
+.DS_Store
+*.swp
+*.swo
+*.tmp
+*.bak
+*.bak.*
+*.before-restore.*
+
+# Runtime/package directories that should never be committed here
+.git/
+node_modules/
+.cache/
+
+# Sensitive files/directories should not live in this repo
+.ssh/
+.gnupg/
+*.pem
+*.key
+*.p12
+*.pfx
+*.ovpn
+id_rsa*
+id_ed25519*
